@@ -1,0 +1,18 @@
+.env# Ignorar arquivos sensíveis e temporários
+.env
+node_modules/
+.DS_Store
+
+# Logs e cache
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Arquivos do sistema
+Thumbs.db
+
+# Possíveis backups locais
+*.bak
+*.tmp
